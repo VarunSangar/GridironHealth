@@ -1,0 +1,14 @@
+injury_report_rows: 76469
+keyword_candidate_rows: 14073
+candidate_player_season_groups: 5408
+player_registry_rows: 26514
+crosswalk_mappings: 23477
+snap_count_rows: 324612
+matched_snap_rows: 324611
+unmatched_snap_rows: 1
+player_season_workload_records: 27151
+candidate_groups_with_workload: 4999
+candidate_groups_without_workload: 409
+injury_report_seasons: 14
+snap_count_seasons: 13
+schedule_seasons: 14
