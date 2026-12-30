@@ -1,0 +1,93 @@
+========================================================================
+GRIDIRONHEALTH: FINAL DATA QUALITY REPORT
+========================================================================
+
+PROJECT SCOPE
+NFL seasons: 2012-2025
+Focus: season-ending lower-body soft-tissue injuries
+Verified event count must be established independently.
+
+SOURCE DATA
+Injury report rows: 76,469
+Candidate report rows: 14,073
+Player registry rows: 26,514
+Snap count source rows: 324,612
+Schedule rows: 3,829
+
+PLAYER-GAME SNAP HISTORY
+Player-game records: 324,612
+Unmatched player-game records: 1
+Records with mapped GSIS ID: 324,611
+
+SNAP HISTORY BY GAME TYPE
+  CON: 2,371
+  DIV: 4,726
+  REG: 310,476
+  SB: 1,179
+  WC: 5,860
+
+SNAP HISTORY BY SEASON
+  2013: 23,799
+  2014: 23,864
+  2015: 23,842
+  2016: 23,890
+  2017: 23,862
+  2018: 23,877
+  2019: 23,862
+  2020: 24,999
+  2021: 26,468
+  2022: 26,381
+  2023: 26,540
+  2024: 26,615
+  2025: 26,613
+
+CANDIDATE LEDGER
+Candidate report rows: 14,073
+Unique candidate player-season groups: 5,408
+
+DIAGNOSIS CLASSIFICATION
+diagnosis_category
+muscle_strain_or_contusion               12630
+multiple_descriptions_review_required     1043
+tendon_or_foot_condition                   392
+excluded_or_out_of_scope                     5
+unclassified                                 3
+
+CANDIDATE WORKLOAD COVERAGE
+workload_coverage_status
+snap_history_available        4999
+unavailable_2012_snap_data     367
+no_matched_snap_history         42
+
+Candidate groups with snap history: 4,999
+Candidate groups without snap history: 409
+
+PLAYER ID CROSSWALK AUDIT
+                    audit_metric  value
+                  crosswalk_rows  23477
+          valid_identifier_pairs  23477
+                 missing_pfr_ids      0
+                missing_gsis_ids      0
+pfr_ids_mapping_to_multiple_gsis      0
+gsis_ids_mapping_to_multiple_pfr      0
+            unique_valid_pfr_ids  23477
+           unique_valid_gsis_ids  23477
+
+IMPORTANT DATA LIMITATIONS
+- Injury report rows are not unique injury events.
+- Practice reports and game reports are separate observations.
+- Generic knee/ankle labels do not establish specific diagnoses.
+- Report status 'Out' does not establish season-ending status.
+- Report modification dates do not establish injury onset dates.
+- Season workload totals are not pre-injury workload.
+- Pre-injury workload requires verified injury dates and individual player-game histories.
+- 2012 snap-count coverage is unavailable in the collected source.
+- Return-to-play requires independent evidence of a subsequent NFL game appearance.
+- Season-ending status must be independently verified for every injury event.
+
+VERIFICATION STATUS
+This pipeline prepares candidates and research infrastructure. It does not automatically certify any injury as season-ending.
+
+========================================================================
+END OF REPORT
+========================================================================

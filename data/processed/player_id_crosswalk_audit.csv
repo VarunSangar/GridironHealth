@@ -1,0 +1,9 @@
+audit_metric,value
+crosswalk_rows,23477
+valid_identifier_pairs,23477
+missing_pfr_ids,0
+missing_gsis_ids,0
+pfr_ids_mapping_to_multiple_gsis,0
+gsis_ids_mapping_to_multiple_pfr,0
+unique_valid_pfr_ids,23477
+unique_valid_gsis_ids,23477
