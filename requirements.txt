@@ -1,0 +1,6 @@
+nflreadpy
+pandas
+pyarrow
+matplotlib
+seaborn
+jupyter
