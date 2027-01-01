@@ -1,0 +1,32 @@
+GRIDIRONHEALTH RESEARCH SCOPE AUDIT
+============================================================
+Official research seasons: 2013-2025
+Number of seasons: 13
+
+Candidate ledger rows: 13,033
+Workload coverage records: 5,041
+Player-game snap records: 324,612
+Schedule records: 3,562
+
+Candidate ledger seasons: [2013.0, 2014.0, 2015.0, 2016.0, 2017.0, 2018.0, 2019.0, 2020.0, 2021.0, 2022.0, 2023.0, 2024.0, 2025.0]
+Snap history seasons: [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+Schedule seasons: [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+
+Game-type distribution in snap history:
+  CON: 2,371 player-game records
+  DIV: 4,726 player-game records
+  REG: 310,476 player-game records
+  SB: 1,179 player-game records
+  WC: 5,860 player-game records
+
+IMPORTANT METHODOLOGICAL LIMITATIONS:
+- Candidate reports are not verified injury events.
+- Season-ending status requires independent evidence.
+- Injury report update dates are not automatically injury dates.
+- Workload must be calculated using games before the injury event.
+- Missing snap data must never be interpreted as zero snaps.
+- Return requires the first subsequent game with recorded snaps.
+- Regular-season and postseason game types remain distinguishable.
+
+2012 is excluded because individual-player snap-count data
+is unavailable in the current source collection.

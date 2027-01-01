@@ -1,0 +1,9 @@
+GRIDIRONHEALTH REGISTRY BUILD AUDIT
+Research scope: 2013-2025
+Candidate observations: 13033
+Review queue rows: 13033
+Snap-history rows: 324612
+Schedule rows: 3562
+Evidence file was newly created and is empty.
+No events admitted to the verified master.
+Enter independently researched evidence and rerun.

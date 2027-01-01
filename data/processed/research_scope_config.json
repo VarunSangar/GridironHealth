@@ -1,0 +1,18 @@
+{
+    "project": "GridironHealth",
+    "league": "NFL",
+    "start_season": 2013,
+    "end_season": 2025,
+    "number_of_seasons": 13,
+    "injury_population": "Independently verified season-ending lower-body soft-tissue injuries",
+    "workload_measures": [
+        "offensive_snaps",
+        "defensive_snaps",
+        "special_teams_snaps"
+    ],
+    "return_definition": "First subsequent NFL game with at least one recorded snap",
+    "excluded_seasons": {
+        "2012": "Individual-player snap-count data unavailable"
+    },
+    "game_type_policy": "Preserve regular-season and postseason game types separately"
+}

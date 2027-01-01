@@ -1,0 +1,39 @@
+GRIDIRONHEALTH 13-SEASON RESEARCH INVENTORY AUDIT
+=======================================================
+Research scope: 2013-2025
+
+SOURCE DATA
+Candidate observations: 13,033
+Snap-history rows: 324,612
+Schedule rows: 3,562
+Evidence rows supplied: 0
+
+INVENTORY
+Inventory rows: 13,033
+Seasons represented in candidates: [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+Duplicate candidate IDs: 0
+
+EXPOSURE PANEL
+Player-game panel rows: 324,612
+Snap rows without schedule match: 0
+Exposure windows use prior REG games only.
+Current game excluded from pre-game workload.
+Missing values are not converted to zero.
+
+EVENT VERIFICATION
+Verified master events: 0
+Rejected evidence rows: 0
+Duplicate verified event IDs: 0
+
+COMPARISON COHORT
+Matched player-game observations: 0
+Matching dimensions: season, week, game type, position.
+Non-case observations are not proven healthy controls.
+
+LIMITATIONS
+Candidate report rows are not unique injury events.
+Source URLs are not automatically authenticated.
+Season-ending status requires independent evidence review.
+Return-to-action is a participation measure, not medical recovery.
+The comparison cohort may contain unreported or unverified injuries.
+Descriptive associations do not establish causation.

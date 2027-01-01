@@ -1,0 +1,8 @@
+player_name,candidate_report_rows,seasons_found,research_status
+Brent Grimes,8,"2013.0, 2014.0, 2016.0, 2018.0",candidate_found_needs_event_verification
+David Nelson,4,2013.0,candidate_found_needs_event_verification
+Jason Kelce,0,None,no_candidate_match_found
+Darrelle Revis,5,"2013.0, 2015.0, 2016.0",candidate_found_needs_event_verification
+Todd Herremans,1,2014.0,candidate_found_needs_event_verification
+Von Miller,1,2014.0,candidate_found_needs_event_verification
+Travis Benjamin,1,2019.0,candidate_found_needs_event_verification

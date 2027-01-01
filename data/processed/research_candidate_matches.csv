@@ -1,0 +1,21 @@
+candidate_row_id,season,team,week,gsis_id,full_name,report_primary_injury,report_secondary_injury,practice_primary_injury,practice_secondary_injury,report_status,practice_status,date_modified,candidate_diagnosis_text,verification_status,season_ending_verified
+1582,2013.0,MIA,9.0,00-0024183,Brent Grimes,Quadricep,,Quadricep,,Probable,Full Participation in Practice,2013-10-30T11:46:21.000000+0000,Quadricep | Quadricep,unverified,false
+1951,2013.0,MIA,16.0,00-0024183,Brent Grimes,Groin,,Groin,,Probable,Limited Participation in Practice,2013-12-20T13:10:24.000000+0000,Groin | Groin,unverified,false
+1832,2013.0,TB,13.0,00-0025401,Darrelle Revis,Groin,,Groin,,Questionable,Limited Participation in Practice,2013-11-29T13:36:21.000000+0000,Groin | Groin,unverified,false
+1398,2013.0,NYJ,6.0,00-0027322,David Nelson,Hamstring,,Hamstring,,Probable,Limited Participation in Practice,2013-10-11T12:11:13.000000+0000,Hamstring | Hamstring,unverified,false
+1473,2013.0,NYJ,7.0,00-0027322,David Nelson,Hamstring,,Hamstring,,Probable,Limited Participation in Practice,2013-10-18T12:52:38.000000+0000,Hamstring | Hamstring,unverified,false
+1542,2013.0,NYJ,8.0,00-0027322,David Nelson,Hamstring,,Hamstring,,Probable,Full Participation in Practice,2013-10-25T10:46:24.000000+0000,Hamstring | Hamstring,unverified,false
+1592,2013.0,NYJ,9.0,00-0027322,David Nelson,Quadricep,,Quadricep,,Probable,Limited Participation in Practice,2013-11-01T10:42:15.000000+0000,Quadricep | Quadricep,unverified,false
+2503,2014.0,MIA,8.0,00-0024183,Brent Grimes,Groin,,Groin,,Probable,Limited Participation in Practice,2014-10-24T13:48:00.000000+0000,Groin | Groin,unverified,false
+2205,2014.0,PHI,3.0,00-0023560,Todd Herremans,Hamstring,,Hamstring,,Probable,Full Participation in Practice,2014-09-19T10:09:33.000000+0000,Hamstring | Hamstring,unverified,false
+2172,2014.0,DEN,3.0,00-0027940,Von Miller,Groin,,Groin,,Probable,Full Participation in Practice,2014-09-19T11:39:48.000000+0000,Groin | Groin,unverified,false
+3165,2015.0,NYJ,3.0,00-0025401,Darrelle Revis,Groin,,Groin,,Questionable,Limited Participation in Practice,2015-09-25T11:20:08.000000+0000,Groin | Groin,unverified,false
+3222,2015.0,NYJ,4.0,00-0025401,Darrelle Revis,Hamstring,,Hamstring,,Probable,Full Participation in Practice,2015-10-02T09:28:10.000000+0000,Hamstring | Hamstring,unverified,false
+4263,2016.0,TB,5.0,00-0024183,Brent Grimes,Hamstring,,Hamstring,,Questionable,Full Participation in Practice,2016-10-08T08:53:05.000000+0000,Hamstring | Hamstring,unverified,false
+4669,2016.0,TB,12.0,00-0024183,Brent Grimes,Quadricep,,Quadricep,,Questionable,Full Participation in Practice,2016-11-25T10:56:59.000000+0000,Quadricep | Quadricep,unverified,false
+4246,2016.0,NYJ,5.0,00-0025401,Darrelle Revis,Hamstring,,Hamstring,,Doubtful,Did Not Participate In Practice,2016-10-07T11:41:46.000000+0000,Hamstring | Hamstring,unverified,false
+4315,2016.0,NYJ,6.0,00-0025401,Darrelle Revis,Hamstring,,Hamstring,,Questionable,Limited Participation in Practice,2016-10-15T09:42:07.000000+0000,Hamstring | Hamstring,unverified,false
+5860,2018.0,TB,1.0,00-0024183,Brent Grimes,Groin,,Groin,,Doubtful,Did Not Participate In Practice,2018-09-07T11:58:48.000000+0000,Groin | Groin,unverified,false
+5902,2018.0,TB,2.0,00-0024183,Brent Grimes,Groin,,Groin,,Out,Did Not Participate In Practice,2018-09-14T11:34:38.000000+0000,Groin | Groin,unverified,false
+5965,2018.0,TB,3.0,00-0024183,Brent Grimes,Groin,,Groin,,Questionable,Full Participation in Practice,2018-09-22T11:24:05.000000+0000,Groin | Groin,unverified,false
+7150,2019.0,LAC,7.0,00-0029269,Travis Benjamin,,,Quadricep,,,Did Not Participate In Practice,2019-10-17T14:25:29.000000+0000,Quadricep,unverified,false

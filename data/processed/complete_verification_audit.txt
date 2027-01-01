@@ -1,0 +1,48 @@
+GRIDIRONHEALTH EVENT DISCOVERY AND VERIFICATION AUDIT
+========================================================================
+Research scope: 2013-2025
+
+INPUT DATA
+Original inventory observations: 13,033
+Player-game exposure rows: 324,612
+Schedule rows: 3,562
+
+EXTERNAL STRUCTURED SOURCES
+Downloaded injury report rows: 70,936
+Downloaded transaction rows: 92,810
+
+DISCOVERY
+Consolidated candidates: 46,176
+Seasons represented: [2013, 2014, 2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+
+EVENT ADJUDICATION
+Event claim records: 0
+Evidence records submitted: 0
+Evidence records rejected by structural checks: 0
+Verified events: 0
+Unresolved events: 46,176
+Excluded events: 0
+
+COMPARISON
+Provisional comparison observations: 0
+
+QUALITY RULES
+- Search links are not evidence.
+- A URL is not proof that a claim is true.
+- Full source content must be reviewed.
+- Official primary and independent corroboration are required.
+- Diagnosis, date, season-ending status and subtype are checked.
+- Game injuries must match the schedule.
+- Unresolved events are excluded from the verified master.
+- Injury report rows are not assumed to be unique events.
+- Transaction records are not assumed to prove diagnoses.
+- Return-to-action is participation, not medical recovery.
+- Comparison candidates are not confirmed healthy controls.
+
+COMPLETENESS LIMITATION
+Public historical data cannot prove that every NFL injury
+was publicly documented or discovered. This pipeline creates
+an auditable population of discovered and adjudicated events.
+It does not certify absolute population completeness.
+
+PIPELINE FINISHED

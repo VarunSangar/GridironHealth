@@ -1,0 +1,8 @@
+﻿source_id,publisher,source_type,url,coverage,research_role,verification_authority,documentation
+NFLVERSE_INJURY_REPORTS,nflverse,structured_injury_reports,https://github.com/nflverse/nflverse-data/releases/download/injuries/injuries_{season}.csv,2009 onward,candidate_discovery,not_sufficient_alone,https://nflreadr.nflverse.com/reference/load_injuries.html
+NFLVERSE_TRANSACTIONS,nflverse,structured_player_transactions,https://github.com/nflverse/nflverse-data/releases/download/transactions/transactions_{season}.csv,1990 onward,roster_transaction_discovery,not_sufficient_alone,https://nflreadr.nflverse.com/reference/load_transactions.html
+NFLVERSE_DATA_DICTIONARY,nflverse,data_documentation,https://nflverse.com/dictionary/,dataset documentation,schema_and_provenance,not_event_evidence,https://nflverse.com/data.html
+NFL_OFFICIAL_NEWS,NFL.com,official_league_reporting,https://www.nfl.com/news/,historical reporting archive,event_verification_lead,review_article_content,https://www.nfl.com/news/
+AP_NEWS,Associated Press,independent_news_reporting,https://apnews.com/hub/nfl,historical reporting archive,independent_corroboration,review_article_content,https://apnews.com/hub/nfl
+REUTERS_SPORTS,Reuters,independent_news_reporting,https://www.reuters.com/world/us/,historical reporting archive,independent_corroboration,review_article_content,https://www.reuters.com/
+ESPN_NFL,ESPN,independent_sports_reporting,https://www.espn.com/nfl/,historical reporting archive,independent_corroboration,review_article_content,https://www.espn.com/nfl/
